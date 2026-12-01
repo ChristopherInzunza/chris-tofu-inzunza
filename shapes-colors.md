@@ -1,0 +1,11 @@
+red
+black
+pentagon
+green
+hexagon
+square
+triangle
+octagon
+purple
+periwinkle
+dodecahedron
